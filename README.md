@@ -25,3 +25,16 @@ Then open:
 - Answers natural-language questions about the displayed data
 - Highlights risks and opportunities
 - Suggests next actions for teams
+
+## Deploy on Render
+
+This repo is ready for Render deployment.
+
+1. Push the repository to GitHub
+2. In Render, choose `New +` -> `Blueprint`
+3. Select this repository
+4. Render will detect `render.yaml`
+5. Add your `OPENAI_API_KEY` in the environment settings
+6. Deploy and open the generated public URL
+
+If you do not set `OPENAI_API_KEY`, the dashboard still deploys, but the AI panel will use fallback responses instead of live OpenAI output.

@@ -4,6 +4,9 @@
   "private": true,
   "description": "Business analytics dashboard with GenAI insights",
   "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "start": "node server.js"
   }
